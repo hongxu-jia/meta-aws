@@ -32,7 +32,7 @@ SRC_URI = "\
     file://run-ptest \
 "
 
-SRCREV = "669cae69782eb65b547af10a1dbd071fa804ebfc"
+SRCREV = "1e79059fe0c01540ba2d066b762bf38df6239c2a"
 
 # version 2.x
 UPSTREAM_CHECK_GITTAGREGEX = "(?P<pver>2\.\d+(\.\d+)+)"
