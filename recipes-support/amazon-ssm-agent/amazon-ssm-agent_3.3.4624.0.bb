@@ -13,7 +13,7 @@ SRC_URI = "\
     file://run-ptest \
     "
 
-SRCREV = "0421963b5ad118a7afb5cce11b0566faa4d96fe0"
+SRCREV = "61d87901c7abf20ce052b07e7bd6407d6248cd35"
 
 GO_IMPORT = ""
 
