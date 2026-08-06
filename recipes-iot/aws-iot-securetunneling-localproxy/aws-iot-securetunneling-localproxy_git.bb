@@ -25,7 +25,7 @@ SRC_URI = "\
     file://0005-fix-boost-system-header-only.patch \
     file://run-ptest \
     "
-SRCREV = "18f6bc3593423dac85349a23467675783a9e7619"
+SRCREV = "66413b7b1c7a789566cd616be0061675a5fe5e98"
 
 UPSTREAM_CHECK_COMMITS = "1"
 
