@@ -8,7 +8,7 @@ SRC_URI = "\
         git://github.com/aws/aws-iot-device-sdk-python-v2.git;protocol=https;branch=${BRANCH} \
         file://run-ptest\
         "
-SRCREV = "bb7ceeaaba160e9a1efff7eea7c771fec3006c4b"
+SRCREV = "2f05848eb28b402962e81592c81a231900aa6598"
 
 inherit setuptools3 ptest
 
