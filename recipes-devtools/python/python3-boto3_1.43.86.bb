@@ -12,7 +12,7 @@ SRC_URI = "\
     file://python_dependency_test.py \
     "
 
-SRCREV = "e6aee5dccd2169966814e328eaebdd14b742a0e2"
+SRCREV = "81ae04772b0cb5ef0547f19f52d61836677f8569"
 
 inherit setuptools3 ptest
 
