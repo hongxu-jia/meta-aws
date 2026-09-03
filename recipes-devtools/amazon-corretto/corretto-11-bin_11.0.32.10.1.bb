@@ -23,10 +23,10 @@ BASE:x86 = "amazon-corretto-${PV}-linux-x86"
 SRC_URI:x86 = "https://corretto.aws/downloads/resources/${PV}/amazon-corretto-${PV}-linux-x86.tar.gz;name=x86"
 
 # you can find checksum here: https://github.com/corretto/corretto-11/releases  since devtool upgrade can only do one arch atm.
-SRC_URI[x86-64.sha256sum] = "70f6ff3668f27d1052f9e26c7a00d601774a556a49e6e9e7faa9d510ae1d0dbe"
-SRC_URI[aarch64.sha256sum] = "8ee5fba821463363dc76a18049e338d12c74752430a743aa405af126a62218da"
-SRC_URI[arm.sha256sum] = "2a2253ec40e3c275fa29687382f7782ff0a421114385ec34a2df2e32fd17d634"
-SRC_URI[x86.sha256sum] = "7423a636ca1000688e874cdb961a507012f6eacb9cf42afc1273a7f279c61ada"
+SRC_URI[x86-64.sha256sum] = "076ab46faa8606366a33f5ac3bcc5d880dde23ab91d827fedc05e1367592c902"
+SRC_URI[aarch64.sha256sum] = "5ee984d59dfc54fec798c908618c1b952622232d3b458a439b4ecfbc461cae5a"
+SRC_URI[arm.sha256sum] = "60ba5186b572ce405c1df653a9ddb43dc1539af6c3ff85b70747a0203c2bdd1b"
+SRC_URI[x86.sha256sum] = "8d841f98ede27d13929dd72a943440641fc82f8045bf8f96ecaa2006c5f3b66e"
 
 # also available in master (not kirkstone) in classes-recipe: github-releases
 UPSTREAM_CHECK_REGEX ?= "releases/tag/v?(?P<pver>\d+(\.\d+)+)"
