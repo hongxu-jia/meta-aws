@@ -19,7 +19,7 @@ SRC_URI = "\
     git://github.com/awslabs/aws-c-s3.git;protocol=https;branch=${BRANCH} \
     file://run-ptest \
     "
-SRCREV = "a31a657840daffbfa7749b63cd0e2a178a6a5d9e"
+SRCREV = "b7a510852d7ceb9d6acdf6d3f67117de65b863db"
 
 inherit cmake ptest pkgconfig
 
