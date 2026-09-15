@@ -19,7 +19,7 @@ SRC_URI = "\
     file://ptest_result.py \
     "
 
-SRCREV = "7b340699b752dd0d9a130dde1eb8bf0671f7418c"
+SRCREV = "abb5744296c109f98f745aab77796531933e9a34"
 
 inherit cmake ptest pkgconfig
 
