@@ -15,7 +15,7 @@ SRC_URI = "\
     file://run-ptest \
     file://001-enable-tests-with-crosscompiling.patch \
     "
-SRCREV = "f678bda9e21f7217e4bbf35e0d1ea59540687933"
+SRCREV = "de0fbe807a409158c3fa285bafb88120c8989609"
 
 inherit cmake ptest pkgconfig
 
