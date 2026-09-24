@@ -878,7 +878,7 @@ SRC_URI = "\
     git://github.com/awslabs/aws-lc.git;protocol=https;branch=${BRANCH} \
     file://run-ptest \
     "
-SRCREV = "44766fa7daa88e5afc7fc6de3311c48eeeb02f39"
+SRCREV = "3fe7e081e62131b6776f0d923312b5e6756907ce"
 UPSTREAM_CHECK_GITTAGREGEX = "v(?P<pver>.*)"
 
 # nooelint: oelint.vars.specific
